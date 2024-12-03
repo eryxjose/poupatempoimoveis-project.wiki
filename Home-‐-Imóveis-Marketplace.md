@@ -80,4 +80,4 @@ Uma plataforma digital para intermediação imobiliária, que funcione como um m
 ---
 
 ### Conclusão
-A ideia apresentada no texto é promissora e atende a uma lacuna significativa no mercado imobiliário. Com um modelo de negócios centrado em tecnologia e eficiência, a plataforma pode transformar a forma como imóveis são comercializados, oferecendo mais transparência e reduzindo os custos operacionais para todas as partes.
+Esta plataforma atende a uma lacuna significativa no mercado imobiliário. Com um modelo de negócios centrado em tecnologia e eficiência, a plataforma pode transformar a forma como imóveis são comercializados, oferecendo mais transparência e reduzindo os custos operacionais para todas as partes.
