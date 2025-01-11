@@ -1,4 +1,4 @@
-No Brasil, por exemplo, a legislação relevante incluiria o **Código Civil**, o **Código de Defesa do Consumidor (CDC)** e o **Marco Civil da Internet**.
+No Brasil, por exemplo, a legislação relevante inclui o **Código Civil**, o **Código de Defesa do Consumidor (CDC)** e o **Marco Civil da Internet**.
 
 ### **Pontos que conferem validade jurídica**
 1. **Consentimento Livre e Esclarecido**
@@ -53,5 +53,5 @@ No Brasil, por exemplo, a legislação relevante incluiria o **Código Civil**, 
 ---
 
 ### **Conclusão**
-O fluxo de registro, incluindo o checkbox de concordância, pode sim ter validade jurídica desde que os termos sejam claros, acessíveis e armazenados de forma segura. No entanto, é essencial que o texto e o processo sejam revisados por especialistas para garantir conformidade com a legislação aplicável e mitigar riscos jurídicos futuros.
+O fluxo de registro, incluindo o checkbox de concordância, pode ter validade jurídica desde que os termos sejam claros, acessíveis e armazenados de forma segura. No entanto, é essencial que o texto e o processo sejam revisados por especialistas para garantir conformidade com a legislação aplicável e mitigar riscos jurídicos futuros.
 
