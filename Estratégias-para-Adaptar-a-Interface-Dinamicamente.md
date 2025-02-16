@@ -1,5 +1,4 @@
 
-## **🔥 Estratégias para Adaptar a Interface Dinamicamente**
 ### ✅ **1. Gerenciar Perfis de Usuário Globalmente (MobX ou Context API)**
 - Quando o usuário faz login, a API deve **retornar o perfil do usuário** (`Seller`, `Buyer` ou `Visitante`).
 - Esse perfil pode ser armazenado globalmente no **MobX Store** (já usado no projeto) ou na **Context API**.
